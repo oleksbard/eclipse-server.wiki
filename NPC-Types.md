@@ -1,6 +1,6 @@
 * **"Suicide" drone** - no weapons, trying to bump actor's ship and explode, doing significant damage in the process; size = 16
-* **Sentry drone** - static 1 turret drone; have some maximum range
-* **Shield drone** - will try to intercept projectiles and missiles; usually can be found in Carriers
+* **Sentry drone** - static 1 turret drone; have some maximum range; size = 16
+* **Shield drone** - will try to intercept projectiles and missiles; usually can be found in Carriers; size = 16
 * **ECM Frigate** - use non-lethal weapons(webs, jammers etc), orbit; size = 32
 * **Interceptor** - have 1 non-turret projectile weapon, attack in waves (come to actor while shooting, retreat, repeat), capable to use **overdrive**, **fast**; size = 32
 * **Destroyer** - 2-4 turret frigate class ship, orbiting; size = 32
