@@ -1,0 +1,8 @@
+- NPC are going to spawn in **groups**
+- every NPC Group would have **separate aggro list**
+- NPC are going to attack the entity that are **highest** in that list
+- Once in 10 seconds aggro list are updated
+- Player should be inside of aggro radius to appear in the list
+- Player that are inside of aggro radius are going to receive **+1 aggro point** / check
+- Player that are attacking NPC are going to receive **+10 aggro points / attack**
+- Killing of NPC are going to cost **+40 points / kill**
